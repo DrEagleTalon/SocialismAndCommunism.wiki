@@ -1,0 +1,1 @@
+Make sure follow all *Rules* and *Guidelines* of our [SubReddit r/SocialismAndCommunism](https://reddit.com/r/SocialismAndCommunism/) here as well. 
